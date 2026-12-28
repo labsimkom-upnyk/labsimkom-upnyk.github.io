@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://labsimkom-upnyk.github.io/mpd/sitemap.xml
